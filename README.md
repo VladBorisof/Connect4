@@ -24,7 +24,7 @@ Numpy
 pip install -r requirements.txt
 ```
 
-## Srart
+## Start
 ```bash
 python main.py
 ```
